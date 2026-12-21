@@ -1,6 +1,6 @@
 # Packaging OODO Triple Match for Android (APK / AAB)
 
-This project is pre-configured for offline PWA installation and Android packaging with **Capacitor**.
+This project is pre-configured for Android packaging with **Capacitor**.
 
 ## 1. Build the Web Bundle
 

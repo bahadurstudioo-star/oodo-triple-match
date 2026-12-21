@@ -30,7 +30,6 @@ import {
   PowerUpType,
   SettingsState,
 } from '../game/types';
-import { PWAInstallButton } from './PWAInstallButton';
 
 /* ---------------- Shared Modal Shell ---------------- */
 
@@ -597,7 +596,6 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
           enabled={settings.hapticsEnabled}
           onToggle={() => onUpdateSettings({ hapticsEnabled: !settings.hapticsEnabled })}
         />
-        <PWAInstallButton variant="row" />
       </div>
 
       {/* Local save stats */}

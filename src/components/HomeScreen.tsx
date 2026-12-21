@@ -13,7 +13,6 @@ import {
 import { codeToFlag, CountryLanguage, IndianLanguage } from '../game/countries';
 import { TranslationSet } from '../game/i18n';
 import { PlayerProgress } from '../game/types';
-import { PWAInstallButton } from './PWAInstallButton';
 
 const HOME_EMBLEM = '/src/assets/images/oodo_home_emblem_1797857652791.jpg';
 const PORTRAIT_BG = '/src/assets/images/game_bg_garden_1797857650226.jpg';
@@ -192,10 +191,6 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           </button>
         </div>
 
-        {/* In-App PWA Install Prompt (auto-hides if installed) */}
-        <div className="mt-4 flex items-center justify-center">
-          <PWAInstallButton variant="hero" />
-        </div>
       </main>
     </div>
   );

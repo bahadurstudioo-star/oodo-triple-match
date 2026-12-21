@@ -1,6 +1,6 @@
 /**
  * Pure Web Audio API sound effects and relaxing marimba background music engine.
- * Zero external audio dependencies — works 100% offline in PWA and Android APK/AAB.
+ * Zero external audio dependencies — works in web browsers and Android APK/AAB.
  */
 
 class SoundEngine {
