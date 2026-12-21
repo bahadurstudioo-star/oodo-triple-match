@@ -1,0 +1,6 @@
+{
+  "name": "OODO Triple Match",
+  "description": "A vibrant, endless triple tile matching puzzle game with handcrafted ceramic tiles, progressive multi-layer boards, power-ups, daily rewards, and offline mobile play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
